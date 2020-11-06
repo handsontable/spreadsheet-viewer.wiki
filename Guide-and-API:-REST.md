@@ -1,0 +1,39 @@
+To instruct SpreadsheetViewer to boot into a specific state directly upon loading, you can use the REST API. The amount of commands is not as rich as in the [[Web Messaging API|Guide and API: Web Messaging]], however, it has a benefit - you can get SpreadsheetViewer to render a specific sheet of a workbook without relying on asynchronous `postMessage` communication. We use this API in testing.
+
+---------
+
+# REST API Reference
+
+All parameters in REST API are optional because the SV frame can be driven without them using the [[Client Library API|Guide and API: Client Library]].
+
+There are only a handful supported URL query string parameters, all of which are listed below:
+
+Parameter | Description
+------|------
+`workbookUrl` | optionally, a URL to a workbook file. It must be an HTTP or HTTPS URL. Note: Data URL nor ArrayBuffer are not supported in the REST API, however, they are supported in [[Guide and API: Client Library]] and [[Guide and API: Web Messaging]].
+`licenseKey` | optionally, a string representing Spreadsheet Viewer license key. Default value: empty string (meaning: unlicensed)
+`sheet` | optionally, a number, starting from 0, representing the index of the sheet within the document that will be open after the file loads. Default value: `0`
+`themeStylesheet` | optionally, a string representing the name of the built-in theme (color scheme) which can be either `light` or `dark`. Default value: `dark`
+`fileName` | optionally, a string representing a file name of the current workbook. If the file name is not provided and `workbookUrl` is an HTTP(S) URL, the app considers the last segment of the URL as the file name (after the last `/`). Otherwise, if the file name cannot be determined, the app will show "Unnamed file" as the file name.
+`flags` | optionally and recommend to use it carefully. Flags enable experimental features, each flag should be separated by coma `,`. Current available flags: `charts`. [Extensive description is below](#feature-flags). 
+
+Example URL: http://localhost:5000/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx
+
+Example URL with feature flags: http://localhost:5000/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx?flags=charts
+
+## Feature flags
+
+Feature flags (called also experimental flags) enable experimental features which out of the box were turned off. Please to use it carefully and with fully knowledge what it's enabled.
+
+*As default all flags are turned off.*
+
+How to enable?
+* To enable one please use RestAPI `?flags=FLAG_NAME`. 
+* In the case of using more than one flags it's require to separate it by coma char (`,`), for instance `?flags=FLAG_NAME,FLAG_NAME_2,FLAG_NAME_3`. 
+* Any other way to define array param in query string is not acceptable as design (f/i. `?flags[]=FLAG_NAME`).
+
+Supported features flags:
+
+Flag Name | Description
+----------|-------------
+`charts` | Enable parsing and displaying charts. Current version of chart feature is far from ideal and marked as experimental. 
