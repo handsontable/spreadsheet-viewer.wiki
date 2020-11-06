@@ -11,6 +11,3 @@ Only this category will be published as the public documentation
 - [[Product architecture]]
 - [[Error codes]]
 - [[Features and known limitations]]
-- Security
-- End-user manual
-- Open-source licenses
