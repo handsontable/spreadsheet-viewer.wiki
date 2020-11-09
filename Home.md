@@ -1,8 +1,4 @@
-Welcome to the spreadsheet-viewer wiki!
-
-## Table of contents
-
-Only this category will be published as the public documentation
+Welcome to wiki that contains public documentation for [Handsontable Spreadsheet Viewer](https://handsontable.com/spreadsheet-viewer).
 
 - [[Installation]]
 - [[Guide and API: Client Library]]
