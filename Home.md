@@ -9,4 +9,4 @@ Welcome to wiki that contains public documentation for [Handsontable Spreadsheet
 - [[Features and known limitations]]
 - Security
 - End-user manual
-- Open-source licenses
+- [[Open-source licenses]]
