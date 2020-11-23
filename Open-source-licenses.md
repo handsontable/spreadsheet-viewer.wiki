@@ -38,7 +38,7 @@ Spreadsheet Viewer bundle includes the following third-party software licensed u
    https://fontfaceobserver.com/  
 - **purify-ts**  
    Author: gigobyte  
-   License: Open source (MIT)  
+   License: Open source (ISC)  
    https://github.com/gigobyte/purify  
 - **react**  
    Author: React Authors  
