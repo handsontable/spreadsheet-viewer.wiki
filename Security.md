@@ -23,6 +23,17 @@ The above rules allow for downloading workbooks from other domain as well, as lo
 
 **Note** that due to a [certain Firefox bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1365502), when the `frame-src` policy is enabled, Firefox blocks downloading workbooks from origins other than the ones specified in the mentioned policy. For example, if we want to download a workbook loaded from `app.com`, the host page needs to either be on the origin `app.com` or `app.com` must be included in the `frame-src` policy.
 
+In other words, the minimum rules required to include Spreadsheet Viewer on your page are:
+```html
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';">
+```
+
+And if your `assetsUrl` configuration points to an origin different than your host page:
+
+```html
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src 'self' <assets-url-origin>;">
+```
+(e.g. if you specify `assetsUrl` to be `static.my-app.com/assets/spreadsheet-viewer/index.html`, replace `<assets-url-origin>` above with `static.my-app.com`).
 
 ## Cross-Origin Resource Sharing (CORS)
 
