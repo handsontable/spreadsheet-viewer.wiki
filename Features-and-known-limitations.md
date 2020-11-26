@@ -17,6 +17,10 @@ Our team is dedicated to investigate any failures and improve the product in the
 
 Below is a list of known limitations that are not considered bugs. To browse our plans for fixing known bugs, see https://github.com/handsontable/spreadsheet-viewer-dev/issues
 
+### Formulas
+
+Spreadsheet Viewer does not recalculate the formulas used in a workbook file. Rather, it displays the formula results that were stored in the file at the time of saving. This is significant for formulas related to date and time. For example, the presented result of a formula `=TODAY()` is the date when the file was last saved by a spreadsheet app that recalculated the formula.
+
 ### Zoom
 
 Currently, Spreadsheet Viewer does not have a UI control for zoom. However, browser-controlled page zoom works, as presented on the screenshot below. Customers must keep in mind that page zoom is applied to the top application frame. To allow page zoom, the top application RWD configuration (`<meta viewport="...">` tag) must be undefined or defined in a way that allows user scalable pages. Specifically, avoid `user-scalable="no"`, keep `maximum-scale` value 2 or higher, and `minimum-scale` at 0.5 or less. This is in line with [WCAG 2.0 success criterion 1.4.4](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-scale.html).
