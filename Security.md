@@ -1,7 +1,7 @@
 As explained on the other pages, Spreadsheet Viewer consists of two main components:
 
 1. The main app, `sv`, ran inside of an `<iframe>`
-2. The "Client library", a small wrapper for `sv` to abstract the postmessage API with an easier one to use.
+2. The [[Client Library|Guide and API: Client Library]], a small wrapper for `sv` to abstract the postmessage API with an easier one to use.
 
 This means that installing Spreadsheet Viewer on your site securely is relatively straight forward, and we took security precautions in order to not expose your or your users' data.
 
@@ -35,7 +35,7 @@ And if your `assetsUrl` configuration points to an origin different than your ho
 ```
 (e.g. if you specify `assetsUrl` to be `static.my-app.com/assets/spreadsheet-viewer/index.html`, replace `<assets-url-origin>` above with `static.my-app.com`).
 
-If you're pulling the Client Library from an origin other than the host page or you're using it inline in a `<script>` tag, you will also need to add the `script-src` directive to your CSP rules: `script-src <client-library-origin>`. See the [MDN docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script) for more info.
+If you're pulling the [[Client Library|Guide and API: Client Library]] from an origin other than the host page or you're using it inline in a `<script>` tag, you will also need to add the `script-src` directive to your CSP rules: `script-src <client-library-origin>`. See the [MDN docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script) for more info.
 
 ## Cross-Origin Resource Sharing (CORS)
 
