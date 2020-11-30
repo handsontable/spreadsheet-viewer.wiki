@@ -35,6 +35,8 @@ And if your `assetsUrl` configuration points to an origin different than your ho
 ```
 (e.g. if you specify `assetsUrl` to be `static.my-app.com/assets/spreadsheet-viewer/index.html`, replace `<assets-url-origin>` above with `static.my-app.com`).
 
+If you're pulling the Client Library from an origin other than the host page or you're using it inline in a `<script>` tag, you will also need to add the `script-src` directive to your CSP rules: `script-src <client-library-origin>`. See the [MDN docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script) for more info.
+
 ## Cross-Origin Resource Sharing (CORS)
 
 Spreadsheet Viewer supports loading workbooks from URL's, both from the same origin and from foreign origins. If you want to load workbooks from origins other than the one your page is hosted on, ensure that a proper CORS header is included in the response of the foreign origin's server.
