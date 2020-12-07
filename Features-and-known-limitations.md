@@ -63,7 +63,7 @@ If the user's system does not have a font installed, some fonts are substituted 
 - Calibri → Carlito
 - Cambria → Caladea
 
-Other fonts fall back to generic system `serif` font.
+Other fonts fall back to Arial/Liberation Sans font in they are not present in the user's system.
 
 ### Frozen panes
 
