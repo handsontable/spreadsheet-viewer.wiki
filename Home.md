@@ -2,9 +2,7 @@
 
 ### Spreadsheet Viewer is a developer-friendly JavaScript tool that lets your users preview Excel files without leaving your web app
 
-[✨ Try the live demo](https://handsontable.com/spreadsheet-viewer)
-
-[![img](./img/frameworks.png)](https://github.com/handsontable/spreadsheet-viewer/wiki/Installation)
+## [✨ Try the live demo](https://handsontable.com/spreadsheet-viewer)
 
 ## Documentation
 
