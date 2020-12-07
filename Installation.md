@@ -4,6 +4,12 @@ As an early adopter you get access to the TypeScript source code and **will be r
 
 We've ensured that the installation process is as easy as possible, whilst also providing you with a great amount of flexibility.
 
+## Framework support
+
+Spreadsheet Viewer is framework-agnostic. Quick start examples are available for:
+
+<img src="https://raw.githubusercontent.com/wiki/handsontable/spreadsheet-viewer/img/frameworks.png" width="500">
+
 # Structure
 
 The project consists of two main components:
