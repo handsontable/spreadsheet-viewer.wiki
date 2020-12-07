@@ -7,7 +7,7 @@ Below is a list of existing features. To browse plans about future features, see
 - Text cell formatting (font family)
 - Cell borders
 - Experimental charts support
-- _(add more features that are verifiable using the test files)_
+- _(TODO add more features that are verifiable using the test files)_
 
 ## Known limitations
 
@@ -16,6 +16,10 @@ As with any Web-based product, Handsontable Spreadsheet Viewer’s performance i
 Our team is dedicated to investigate any failures and improve the product in the subsequent releases.
 
 Below is a list of known limitations that are not considered bugs. To browse our plans for fixing known bugs, see https://github.com/handsontable/spreadsheet-viewer-dev/issues
+
+### Globalization
+
+The numbers and dates are displayed using American English locale, even if they are stored in different locale in the spreadsheet file.
 
 ### Formulas
 
@@ -28,10 +32,6 @@ Currently, Spreadsheet Viewer does not have a UI control for zoom. However, brow
 Screenshot: Spreadsheet Viewer at page zoom level 300%.
 
 ![](https://user-images.githubusercontent.com/566463/97979915-400e1580-1dd0-11eb-9cec-de18808f4979.png)
-
-### Row heights
-
-Rows with height smaller than 23 pixels are displayed as 23 pixels high, due to a current limitation in Handsontable: https://github.com/handsontable/handsontable/issues/4021#issuecomment-553432966
 
 ### Password protection
 
@@ -49,8 +49,9 @@ Explanation of how did we come up with these limits: [[Displayed cell range]]
 
 Spreadsheet Viewer is configured to display the crash screen if the workbook contains more than 100 sheets.
 
-### Hidden columns
-"Hidden columns" feature is disabled because rows styles were applying too late, due to a current limitation in Handsontable: https://github.com/handsontable/handsontable/issues/5883. 
+### Hidden rows and columns
+
+Hidden rows and columns are displayed as regular rows and columns.
 
 ### Fonts
 
