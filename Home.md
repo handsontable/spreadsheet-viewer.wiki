@@ -4,7 +4,7 @@
 
 [✨ Try the live demo](https://handsontable.com/spreadsheet-viewer)
 
-[![img](./img/arch_client.png)](https://github.com/handsontable/spreadsheet-viewer/wiki/Installation)
+[![img](./img/frameworks.png)](https://github.com/handsontable/spreadsheet-viewer/wiki/Installation)
 
 ## Documentation
 
