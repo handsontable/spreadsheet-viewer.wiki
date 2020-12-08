@@ -15,6 +15,7 @@
    - [Product architecture](https://github.com/handsontable/spreadsheet-viewer/wiki/Product-architecture)
    - [Error codes](https://github.com/handsontable/spreadsheet-viewer/wiki/Error-codes)
    - [Security](https://github.com/handsontable/spreadsheet-viewer/wiki/Security)
+   - [Customization](https://github.com/handsontable/spreadsheet-viewer/wiki/Customization)
 - [Features and known limitations](https://github.com/handsontable/spreadsheet-viewer/wiki/Features-and-known-limitations)
 - [Open-source licenses](https://github.com/handsontable/spreadsheet-viewer/wiki/Open-source-licenses)
 
