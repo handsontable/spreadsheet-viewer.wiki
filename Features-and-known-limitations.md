@@ -19,7 +19,7 @@ Below is a list of known limitations that are not considered bugs. To browse our
 
 ### Globalization
 
-The numbers and dates are displayed using American English locale, even if they are stored in different locale in the spreadsheet file.
+The numbers and dates are displayed using American English locale.
 
 ### Formulas
 
