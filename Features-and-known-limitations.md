@@ -8,6 +8,9 @@ Below is a list of existing features. To browse plans about future features, see
 - Cell borders
 - Experimental charts support
 - _(TODO add more features that are verifiable using the test files)_
+- Bundle size
+- Programming stack
+- Locale
 
 ## Known limitations
 
