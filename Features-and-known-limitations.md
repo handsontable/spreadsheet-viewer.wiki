@@ -11,6 +11,7 @@ Below is a list of existing features. To browse plans about future features, see
 - Bundle size
 - Programming stack
 - Locale
+- Browser support
 
 ## Known limitations
 
