@@ -23,7 +23,7 @@ The `configuration` object describes the environment in which the Spreadsheet Vi
 
 The return value is a promise that resolves with a `SpreadsheetViewerInstance` object, when the iframe's static application assets (internal CSS, JS files) are fully loaded and available for use.
 
-Before the promise is resolved, the iframe displays a static loading screen (🏗 not true yet, now it is blank) and rejects any communication from the host app.
+Before the promise is resolved, the iframe displays a static loading screen and rejects any communication from the host app.
 
 _Note about cold vs hot start._ We call it a "hot start" if you keep the iframe hidden until the promise is resolved, or a "cold start" if you display the iframe before the promise is resolved. All our code samples demonstrate a "hot start" because the user experience is superior.
 
