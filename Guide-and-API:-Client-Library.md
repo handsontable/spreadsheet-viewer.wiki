@@ -4,7 +4,7 @@ The client library is very easy to use. As a developer, integrating Spreadsheet 
 
 Client library has a convenient API that uses ES6 [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise). `Promise` is available in any modern JavaScript engine. However, it is not available natively in IE11. If your app supports IE11, your code must load a polyfill that includes `Promise`. In our demo, we are using CoreJS 2 polyfill for that ([example](https://github.com/handsontable/spreadsheet-viewer-dev/blob/d102c49a0f8415bf2b6f0f5a36f2cfeddcc01c8d/src/drag-drop-demo/utils/polyfills.ts#L4)), but other polyfills are equally good.
 
-Usage of the client library is presented in the sample project `src/drag-drop-demo`.
+Usage of the client library is presented in the quickstart examples included in the Spreadsheet Viewer zip file.
 
 ---------
 
