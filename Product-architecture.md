@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/566463/78113434-09b68500-7400-11ea-9632-dddcc8cc8cb4.png)
+![](https://imgur.com/VzKSk7o.png)
 
 ## Layer 0: `Controller`
 
