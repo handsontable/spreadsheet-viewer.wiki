@@ -13,10 +13,9 @@ Reading supported file format's binary and converting it into a JSON representat
 
 Implemented using a fork of SheetJS with our modifications (https://github.com/handsontable/js-xlsx).
 
-We have a separate parser for every format. Considerations:
-   - parsers (XLSX, XLS, CSV, Numbers) are in separate files, so that only one parser is loaded on demand
-   - parser runs in a Web Worker. Web Worker does not hang the browser's main thread, which allows drawing UI while parsing 
-   - the in-browser parser can be replaced by a data model obtained from the server
+Considerations:
+   - parser runs in a Web Worker. Web Worker does not hang the browser's main thread, which allows drawing UI while parsing
+   - parser only parses the sheet that's desired to be shown
    - all parsers will need to return a compatible data model, so that there are no parser-specific hacks in the interpreter.
 
 This layer runs on the client or the server, depending on the chosen architecture. Therefore, it needs a public API.
