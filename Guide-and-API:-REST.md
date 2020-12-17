@@ -32,8 +32,10 @@ How to enable?
 * In the case of using more than one flags it's require to separate it by coma char (`,`), for instance `?flags=FLAG_NAME,FLAG_NAME_2,FLAG_NAME_3`. 
 * Any other way to define array param in query string is not acceptable as design (f/i. `?flags[]=FLAG_NAME`).
 
-Supported features flags:
+Supported feature flags:
 
 Flag Name | Description
 ----------|-------------
-`charts` | Enable parsing and displaying charts. Current version of chart feature is far from ideal and marked as experimental. 
+`charts` | Enable parsing and displaying charts. Current version of chart feature is far from ideal and marked as experimental.
+`fullPage` | Enables full page mode - only the grid will be displayed, without any UI around it (like the tab bar).
+`moreformats` | Enables experimental support for more workbook formats, other than `xlsx` and `xltx`. The following additional filename extensions will be enabled for parsing: `.xls`, `.xla`, `.xlt`, `.xlsm`, `.xltm`, `.xlam`, `.xlsb`, `.ods`, `.numbers`.
