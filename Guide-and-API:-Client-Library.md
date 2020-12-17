@@ -59,13 +59,21 @@ The only argument is an object with the following properties:
 
 Request message to Spreadsheet Viewer to render a file. Provided a URL, Spreadsheet Viewer will download and render the file. Provided a [Data URL](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs) or an `ArrayBuffer`, Spreadsheet Viewer will render the file contents without additional downloading.
 
-While loading and parsing the workbook file, Spreadsheet Viewer displays an animated loading screen. 
+While loading and parsing the workbook file, Spreadsheet Viewer displays an animated loading screen.
 
 Arguments:
 
 - `workbook`: Required. A URL to a workbook file, or a base64-encoded string (Data URL) representing the file contents or an ArrayBuffer with the file contents.
 - `sheet`: Required. A number, starting from 0, representing the index of the sheet within the document that will be open after the file loads.
 - `fileName`: Required if `workbook` is an `ArrayBuffer`, otherwise optional. A string representing a file name of the current workbook. If the file name is not provided and `workbook` is an HTTP(S) URL, the app considers the last segment of the URL as the file name (after the last `/`). Otherwise, if the file name cannot be determined, the app will show "Unnamed file" as the file name.
+
+#### selectCells(range)
+
+Selects the given cells in the current workbook.
+
+Arguments:
+
+- `range` - Required. `[number, number, number, number]` - `[startRow, startCol, endRow, endCol]`. Specifies a range of the cells to be selected.
 
 ### SV Events
 
