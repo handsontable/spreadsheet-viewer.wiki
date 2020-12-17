@@ -67,7 +67,7 @@ Arguments:
 - `sheet`: Required. A number, starting from 0, representing the index of the sheet within the document that will be open after the file loads.
 - `fileName`: Optional. A string representing a file name of the current workbook. If the file name is not provided and `workbook` is an HTTP(S) URL, the app considers the last segment of the URL as the file name (after the last `/`). Otherwise, if the file name cannot be determined, the app will show "Unnamed file" as the file name.
 
-### Events
+### SV Events
 
 You can catch the events listed below using [EventTarget](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget) interface on the `SpreadsheetViewerInstance` object.
 
@@ -77,15 +77,54 @@ Event emitted when a sheet is changed by the end-user.
 
 The event has a `detail` property, which is an object with the following property:
 
-- `sheet` - a number, starting from 0, representing the index of the sheet within the document
+- `sheet` - a `number`, starting from 0, representing the index of the sheet within the document
 
-### viewActivated
+#### selectionDetails
 
-Event emitted when the view changes.
+Emitted when a selection is made in the data grid.
 
 Properties:
+- `name` - `"cellSelectionChanged"`
+- `range` - `[number, number, number, number]` - coordinates of the selection
 
-- `name`: `viewActivated`
-- `viewName`: `"loading"` (animated loading screen, shown during loading and parsing), `"workbook"` (workbook contents screen) or `"crash"` (crash screen, shown in case of a fatal error)
+### Re-exported events
 
-👷‍♂️ WIP (message with property `viewName: "crash"` will be added in https://github.com/handsontable/spreadsheet-viewer-dev/issues/278)
+These are not triggered in Spreadsheet Viewer's logic and include things like key pressed, that can be used for integration with your app.
+
+#### keydown
+
+When a key is pressed down.
+
+Properties:
+- `name` - `"keydown"`
+- `key` - [`KeyboardEvent.key`](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key)
+
+#### keyup
+
+When a key is released.
+
+Properties:
+- `name` - `"keyup"`
+- `key` - [`KeyboardEvent.key`](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key)
+
+#### drop
+
+When a file (or files) are dropped on the Spreadsheet Viewer window.
+
+Properties:
+- `name` - `"drop"`
+- `files` - [`FileList`](https://developer.mozilla.org/en-US/docs/Web/API/FileList)
+
+#### dragover
+
+When something (for example, a file) is dragged over the Spreadsheet Viewer window.
+
+Properties:
+- `name` - `"dragover"`
+
+#### dragleave
+
+When something (for example, a file) stops being dragged over the Spreadsheet Viewer window (usually used together with the `dragover` event)
+
+Properties:
+- `name` - `"dragleave"`
