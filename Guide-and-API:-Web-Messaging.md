@@ -4,9 +4,9 @@
 
 Spreadsheet Viewer is designed to be used in an iframe or a window and be controlled from the outside code. For that, it implements a low-level Web Messaging API ([see the MSN docs about `postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage)). This is a cross-document messaging defined in the HTML standard. However, this API is stateless and asynchronous, which may be confusing when integrating with your app. For that reason, we have created a [[high-level Client Library API|Guide and API: Client Library]] with a simpler, Promise-driven interface.
 
-The messaging is bidirectional. One direction is referred to as "request messages", the second direction is referred to as "callback messages". 
+The messaging is bidirectional. One direction is referred to as "request messages" (from host to SV), the second direction is referred to as "callback messages" (from SV to host). 
 
-Every message is implemented as a `postMessage` call in which the message is encoded as a JavaScript object. There is one mandatory property in the object: `name`. Other properties are used to carry the details of the message.
+Every message is implemented as a `postMessage` call in which the message is encoded as a JavaScript object. There are two mandatory properties in the object: `name` and `svId`. Other properties are used to carry the details of the message.
 
 This low-level API is not as easy to use as a high-level [client library](https://github.com/handsontable/spreadsheet-viewer-demo/issues/290), however, it is required to implement the client library, as well as it must be used directly when integrating SV with a native app. 
 
@@ -45,7 +45,7 @@ Properties:
 - `name`: `loadWorkbook`
 - `workbook`: Required. A URL to a workbook file, or a base64-encoded string (Data URL) representing the file contents or an `ArrayBuffer` with the file contents.
 - `sheet`: Required. A number, starting from 0, representing the index of the sheet within the document that will be open after the file loads.
-- `fileName`: Optional. A string representing a file name of the current workbook. If the file name is not provided and `workbook` is an HTTP(S) URL, the app considers the last segment of the URL as the file name (after the last `/`). Otherwise, if the file name cannot be determined, the app will show "Unnamed file" as the file name.
+- `fileName`: Required if `workbook` is an `ArrayBuffer`, otherwise optional. A string representing a file name of the current workbook. If the file name is not provided and `workbook` is an HTTP(S) URL, the app considers the last segment of the URL as the file name (after the last `/`). Otherwise, if the file name cannot be determined, the app will show "Unnamed file" as the file name.
 
 Example:
 
@@ -114,14 +114,3 @@ window.addEventListener('message', function(e) {
   }
 });
 ```
-
-### Displaying of an activated view
-
-The callback from Spreadsheet Viewer emitted when the view changes.
-
-Properties:
-
-- `name`: `viewActivated`
-- `viewName`: `"loading"` (animated loading screen, shown during loading and parsing), `"workbook"` (workbook contents screen) or `"crash"` (crash screen, shown in case of a fatal error)
-
-👷‍♂️ WIP (message with property `viewName: "crash"` will be added in https://github.com/handsontable/spreadsheet-viewer-dev/issues/278)
