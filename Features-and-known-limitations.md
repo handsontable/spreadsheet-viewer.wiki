@@ -43,9 +43,9 @@ Password protected workbooks are not supported. An attempt to preview a password
 
 ### Number of columns and rows
 
-Spreadsheet Viewer renders at least 20 rows and at most 10000 rows. This is configurable using the properties: `lowerHardLimitRows`, `upperHardLimitRows`.
+Spreadsheet Viewer renders at least 20 rows and at most 10000 rows. This is configurable using the properties: `LOWER_GRID_LIMIT_ROWS`, `UPPER_GRID_LIMIT_ROWS`.
 
-We render at least 6 columns and at most 256 columns. This is configurable using the properties: `lowerHardLimitColumns`, `upperHardLimitColumns`. Be careful when increasing the upper limitation, because there is a bug related to it: https://github.com/handsontable/spreadsheet-viewer-dev/issues/508
+We render at least 6 columns and at most 256 columns. This is configurable using the properties: `LOWER_GRID_LIMIT_COLUMNS`, `UPPER_GRID_LIMIT_COLUMNS`. Be careful when increasing the upper limitation, because there is a bug related to it: https://github.com/handsontable/spreadsheet-viewer-dev/issues/508
 
 Explanation of how did we come up with these limits: [[Displayed cell range]]
 
