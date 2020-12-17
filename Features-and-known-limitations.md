@@ -49,6 +49,10 @@ We render at least 6 columns and at most 256 columns. This is configurable using
 
 Explanation of how did we come up with these limits: [[Displayed cell range]]
 
+### Download
+
+The download button is not functional in Internet Explorer and older versions of iOS (12 and earlier).
+
 ### Sheets
 
 Spreadsheet Viewer is configured to display the crash screen if the workbook contains more than 100 sheets.
