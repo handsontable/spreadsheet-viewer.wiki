@@ -77,6 +77,8 @@ Other fonts fall back to Arial/Liberation Sans font in they are not present in t
 
 The line at the edge of a frozen pane is not rendered correctly if the pane ends with a merged cell (https://github.com/handsontable/handsontable/issues/6957).
 
+To increase the available screen area, the frozen panes feature is disabled on mobile devices.
+
 ### Embedded objects
 
 There is a limit in Spreadsheet Viewer of the embedded objects (charts, images) as 150 per workbook. If the workbook contains more than 150 objects, the objects above the limit will not be rendered. 
