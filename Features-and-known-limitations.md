@@ -51,7 +51,7 @@ Explanation of how did we come up with these limits: [[Displayed cell range]]
 
 ### Download
 
-The download button is not functional in Internet Explorer and older versions of iOS (12 and earlier).
+The download button is not provided in Internet Explorer and on older versions of iOS (12 and earlier).
 
 ### Sheets
 
