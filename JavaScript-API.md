@@ -25,7 +25,7 @@ The return value is a promise that resolves with a `SpreadsheetViewerInstance` o
 
 Before the promise is resolved, the iframe displays a static loading screen and rejects any communication from the host app.
 
-_Note about cold vs hot start._ We call it a "hot start" if you keep the iframe hidden until the promise is resolved, or a "cold start" if you display the iframe before the promise is resolved. All our code samples demonstrate a "hot start" because the user experience is superior.
+_Note about cold vs hot start._ We call it a "hot start" if you keep the iframe hidden until the promise is resolved, or a "cold start" if you display the iframe before the promise is resolved. The Quick Start examples on the [[Installation]] page and in the ZIP package demonstrate a "cold start" because it is simpler, however the user experience is arguably superior with a "hot start".
 
 Example:
 
