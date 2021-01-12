@@ -84,8 +84,6 @@ Spreadsheet Viewer renders at least 20 rows and at most 10000 rows. This is conf
 
 We render at least 6 columns and at most 256 columns. This is configurable using the properties: `LOWER_GRID_LIMIT_COLUMNS`, `UPPER_GRID_LIMIT_COLUMNS`. Be careful when increasing the upper limitation, because it causes the application to consume a lot of memory when the workbook contains default styles for all columns (issue #508).
 
-Explanation of how did we come up with these limits: [[Displayed cell range]]
-
 ### Download
 
 The download button is not provided in:
