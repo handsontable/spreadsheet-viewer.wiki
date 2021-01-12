@@ -14,7 +14,7 @@ Usage of the JavaScript API is presented in the Quick Start examples included in
 
 `function SpreadsheetViewer(configuration): Promise<SpreadsheetViewerInstance>`
 
-The basis of the JavaScript API is the `SpreadsheetViewer` function that takes a `configuration` object as the parameter and returns a promise of a `SpreadsheetViewerInstance` object.
+The basis of the JavaScript API is the `SpreadsheetViewer` function that takes a `configuration` object as the parameter, sets up the `container` DOM object to receive Spreadsheet Viewer's events and returns a promise of a `SpreadsheetViewerInstance` object.
 
 The `configuration` object describes the environment in which the Spreadsheet Viewer iframe will be installed. It contains the following properties:
 
@@ -40,7 +40,7 @@ sv.then(function(spreadsheetViewerInstance) {
 
 ## SpreadsheetViewerInstance
 
-The `SpreadsheetViewerInstance` extends the Window interface of the Spreadsheet Viewer iframe with additional methods and events. The methods are used to trigger request messages to the iframe and the events are used to catch callback messages from the iframe.
+The `SpreadsheetViewerInstance` interface defines methods used to trigger request messages to the iframe.
 
 ### Methods
 
@@ -75,9 +75,9 @@ Arguments:
 
 - `range` - Required. `[number, number, number, number]` - `[startRow, startCol, endRow, endCol]`. Specifies a range of the cells to be selected.
 
-### SV Events
+### Spreadsheet Viewer's events
 
-You can catch the events listed below using [EventTarget](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget) interface on the `SpreadsheetViewerInstance` object.
+Once the Spreadsheet Viewer instance is available for use, you can catch the events listed below using the [EventTarget](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget) interface on the `container` DOM element.
 
 #### activeSheetChanged
 
@@ -95,13 +95,9 @@ Properties:
 - `name` - `"cellSelectionChanged"`
 - `range` - `[number, number, number, number]` - coordinates of the selection
 
-### Re-exported events
-
-These are not triggered in Spreadsheet Viewer's logic and include things like key pressed, that can be used for integration with your app.
-
 #### keydown
 
-When a key is pressed down.
+A re-exported event from the iframe when a key is pressed down.
 
 Properties:
 - `name` - `"keydown"`
@@ -109,7 +105,7 @@ Properties:
 
 #### keyup
 
-When a key is released.
+A re-exported event from the iframe when a key is released.
 
 Properties:
 - `name` - `"keyup"`
@@ -117,7 +113,7 @@ Properties:
 
 #### drop
 
-When a file (or files) are dropped on the Spreadsheet Viewer window.
+A re-exported event from the iframe when a file (or files) are dropped on the Spreadsheet Viewer window.
 
 Properties:
 - `name` - `"drop"`
@@ -125,14 +121,14 @@ Properties:
 
 #### dragover
 
-When something (for example, a file) is dragged over the Spreadsheet Viewer window.
+A re-exported event from the iframe when something (for example, a file) is dragged over the Spreadsheet Viewer window.
 
 Properties:
 - `name` - `"dragover"`
 
 #### dragleave
 
-When something (for example, a file) stops being dragged over the Spreadsheet Viewer window (usually used together with the `dragover` event)
+A re-exported event from the iframe when something (for example, a file) stops being dragged over the Spreadsheet Viewer window (usually used together with the `dragover` event)
 
 Properties:
 - `name` - `"dragleave"`
