@@ -5,7 +5,7 @@ This page explains how to obtain Spreadsheet Viewer application and how to distr
 
 Spreadsheet Viewer is a web app that runs in an iframe. It is framework-agnostic. 
 
-It is assumed that the integration with the host app is done through Client Libary provided as part of the Spreadsheet Viewer package. The Client Libary is a ECMAScript module that runs in the host app. It is assumed that the host app uses a bundler, which transpilers the ECMAScript module to code that runs in any supported browser. Other integration options than the Client Libary are available, too.
+It is assumed that the integration with the host app is done through [[Client Library|Guide and API: Client Library]] provided as part of the Spreadsheet Viewer package. The Client Libary is a ECMAScript module that runs in the host app. It is assumed that the host app uses a bundler, which transpilers the ECMAScript module to code that runs in any supported browser. Other integration options than the Client Libary are available, too.
 
 Quick start examples are available for:
 
@@ -16,7 +16,7 @@ Quick start examples are available for:
 
 Spreadsheet Viewer is distributed as a ZIP package (file name `SpreadsheetViewer.zip`) with the following contents:
 
-- `./Spreadsheet Viewer.pdf` - a white paper that presents the main use cases and features
+- `./Spreadsheet Viewer.pdf` - a product brochure that presents the main use cases and features
 - `./spreadsheet-viewer/client-library/clientLibrary.js` - a build an ECMAScript module of the [Client Library API|Guide and API: Client Library]
 - `./spreadsheet-viewer/sv` - a default, uncustomized build of the Spreadsheet Viewer iframe assets
 - `./examples/js` - a quick start example for plain JavaScript
@@ -44,9 +44,9 @@ $ cp SpreadsheetViewer/spreadsheet-viewer/client-library/clientLibrary.js <your-
 
 # Usage
 
-There is currently one way to use the `clientLibrary` in your project, by importing it as an ES module.
+There is currently one way to use the [[Client Library|Guide and API: Client Library]] in your project, by importing it as an ES module.
 
-The client library creates an `<iframe>` as a child of the provided `container` element. The iframe loads the assets located at the provided `assetsUrl`:
+The Client Library creates an `<iframe>` as a child of the provided `container` element. The iframe loads the assets located at the provided `assetsUrl`:
 ```js
 import { SpreadsheetViewer } from './clientLibrary';
 
