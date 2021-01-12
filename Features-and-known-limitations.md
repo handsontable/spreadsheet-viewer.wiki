@@ -82,7 +82,7 @@ Password protected workbooks are not supported. An attempt to preview a password
 
 Spreadsheet Viewer renders at least 20 rows and at most 10000 rows. This is configurable using the properties: `LOWER_GRID_LIMIT_ROWS`, `UPPER_GRID_LIMIT_ROWS`.
 
-We render at least 6 columns and at most 256 columns. This is configurable using the properties: `LOWER_GRID_LIMIT_COLUMNS`, `UPPER_GRID_LIMIT_COLUMNS`. Be careful when increasing the upper limitation, because there is a bug related to it: https://github.com/handsontable/spreadsheet-viewer-dev/issues/508
+We render at least 6 columns and at most 256 columns. This is configurable using the properties: `LOWER_GRID_LIMIT_COLUMNS`, `UPPER_GRID_LIMIT_COLUMNS`. Be careful when increasing the upper limitation, because it causes the application to consume a lot of memory when the workbook contains default styles for all columns (issue #508).
 
 Explanation of how did we come up with these limits: [[Displayed cell range]]
 
@@ -129,16 +129,16 @@ There is a limit in Spreadsheet Viewer of the embedded objects (charts, images) 
 Charts support is considered experimental and is disabled by default. To enable it, add a feature flag to the URI: `index.html?flags=charts`
 
 #### Markers
-Some markers cannot be currently easily presented with bizCharts library. Because of that they are simplified in the spreadviewer
+Some markers are simplified:
 
 1. short and long bar markers are presented with single line and ignore marker background settings (https://github.com/handsontable/spreadsheet-viewer-dev/blob/bb2078e9b27d1e524348cc5cc8431db7e66d7cee/client/Components/Charts/chartUtils.ts#L120)
-1. asterisk marker would require two glyphs for front (cross and line). It is being presented with a hexagon instead
+1. asterisk marker would require two glyphs for front (cross and line). It is presented with a hexagon instead
 
 #### 3D charts
-bizCharts doesn't support 3D charts. All 3D variants ([bar3d, area3d, line3d, pie3d](https://github.com/handsontable/spreadsheet-viewer-dev/blob/bb2078e9b27d1e524348cc5cc8431db7e66d7cee/client/Components/Charts/chartUtils.ts#L176)) are being presented with their 2D variants
+All 3D charts variants ([bar3d, area3d, line3d, pie3d](https://github.com/handsontable/spreadsheet-viewer-dev/blob/bb2078e9b27d1e524348cc5cc8431db7e66d7cee/client/Components/Charts/chartUtils.ts#L176)) are presented with their 2D variants
 
 #### Unsupported chart types
-Following chart types are not supported as they require custom, currently unknown methodology to parse. [More information](https://github.com/handsontable/spreadsheet-viewer-dev/issues/65#issuecomment-538435852) [issue](https://github.com/handsontable/spreadsheet-viewer-dev/issues/131)
+Following chart types are not supported (issue #65, #131):
 * Treemap
 * Sunburst
 * Histogram
@@ -151,4 +151,4 @@ Following chart types are not supported as they require custom, currently unknow
 Example:
 ![](https://user-images.githubusercontent.com/6944137/67757480-2b1fd900-fa3c-11e9-830e-c4e380fa554c.png)
 
-Data labels are not currently supported and are being ignored. Part of data labels specification are big transparent markers making space for markers, which are being displayed, leaving blank space [issue](https://github.com/handsontable/spreadsheet-viewer-dev/issues/124)
+Data labels are currently not supported and they might leave blank space marks on the chart (issue #124)
