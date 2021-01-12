@@ -14,7 +14,7 @@ Quick start examples are available for:
 
 # Downloading the ZIP package
 
-Spreadsheet Viewer is distributed as a ZIP package with the following contents:
+Spreadsheet Viewer is distributed as a ZIP package (file name `SpreadsheetViewer.zip`) with the following contents:
 
 - `./Spreadsheet Viewer.pdf` - a white paper that presents the main use cases and features
 - `./spreadsheet-viewer/client-library/clientLibrary.js` - a build an ECMAScript module of the [Client Library API|Guide and API: Client Library]
@@ -32,13 +32,13 @@ Follow the steps:
 
 ```bash
 # 1. Extract the ZIP package
-$ unzip -d spreadsheet-viewer-package spreadsheet-viewer-package.zip
+$ unzip -d SpreadsheetViewer SpreadsheetViewer.zip
 
 # 2. Copy the output from `dist/sv/` into the *static* assets of your project exposed on a web server
-$ cp -r spreadsheet-viewer-package/spreadsheet-viewer/sv <your-project>/static/sv
+$ cp -r SpreadsheetViewer/spreadsheet-viewer/sv <your-project>/static/sv
 
 # 3. Copy the client library into your JavaScript source code
-$ cp spreadsheet-viewer-package/spreadsheet-viewer/client-library/clientLibrary.js <your-project>
+$ cp SpreadsheetViewer/spreadsheet-viewer/client-library/clientLibrary.js <your-project>
 ```
 
 
