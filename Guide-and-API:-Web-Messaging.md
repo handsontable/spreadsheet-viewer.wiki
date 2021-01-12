@@ -1,4 +1,4 @@
-🧪 The Web Messaging API is experimental. We advise the customers to use the Client Libary API.
+🧪 The Web Messaging API is experimental. We advise the customers to use the Client Library API.
 
 -------
 
