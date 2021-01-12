@@ -5,7 +5,7 @@ This page explains how to obtain Spreadsheet Viewer application and how to distr
 
 Spreadsheet Viewer is a web app that runs in an iframe. It is framework-agnostic. 
 
-It is assumed that the integration with the host app is done through the [[JavaScript API]] provided as part of the Spreadsheet Viewer package. The JavaScript API is a ECMAScript module that runs in the host app. It is assumed that the host app uses a bundler, which transpiles the ECMAScript module to code that runs in any supported browser. Other integration choices are listed on the page [[API overview]].
+It is assumed that the integration with the host app is done through the [[JavaScript API]] provided as part of the Spreadsheet Viewer package. The JavaScript API is a ECMAScript module that runs in the host app. It is assumed that the host app uses a bundler, which transpiles the ECMAScript module to code that runs in any supported browser. Other integration choices are listed in the [[API overview]].
 
 Quick start examples are available for:
 
