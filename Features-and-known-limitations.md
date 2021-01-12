@@ -131,11 +131,11 @@ Charts support is considered experimental and is disabled by default. To enable 
 #### Markers
 Some markers are simplified:
 
-1. short and long bar markers are presented with single line and ignore marker background settings (https://github.com/handsontable/spreadsheet-viewer-dev/blob/bb2078e9b27d1e524348cc5cc8431db7e66d7cee/client/Components/Charts/chartUtils.ts#L120)
+1. short and long bar markers are presented with single line and ignore marker background settings
 1. asterisk marker would require two glyphs for front (cross and line). It is presented with a hexagon instead
 
 #### 3D charts
-All 3D charts variants ([bar3d, area3d, line3d, pie3d](https://github.com/handsontable/spreadsheet-viewer-dev/blob/bb2078e9b27d1e524348cc5cc8431db7e66d7cee/client/Components/Charts/chartUtils.ts#L176)) are presented with their 2D variants
+All 3D charts variants (Line 3D, Area 3D, Bar 3D, Pie 3D) are presented with their 2D variants
 
 #### Unsupported chart types
 Following chart types are not supported (issue #65, #131):
