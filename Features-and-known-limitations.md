@@ -50,7 +50,7 @@ Below is a list of existing features.
 
 ## Known limitations
 
-As with any Web-based product, Handsontable Spreadsheet Viewer’s performance is limited by the network, the client’s hardware and the Web browser engine. It is possible that some client configuration combinations will result in poor performance or inability to render the file. In that case, Handsontable Spreadsheet Viewer will do its best to fall back gracefully and present the user with an option to download the file.
+As with any Web-based product, Spreadsheet Viewer’s performance is limited by the network, the client’s hardware and the Web browser engine. It is possible that some client configuration combinations will result in poor performance or inability to render the file. In that case, Spreadsheet Viewer will do its best to fall back gracefully and present the user with an option to download the file.
 
 Our team is dedicated to investigate any failures and improve the product in the subsequent releases.
 
