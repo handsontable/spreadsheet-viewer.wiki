@@ -57,19 +57,3 @@ Technology: React (integrates with any client-side framework, because it's in an
 ### Advanced: client-side with server acceleration
 
 ![img](./img/arch_client_server.png)
-
-### APIs
-
-It is the most maintainable (in terms of cost as well as clarity of our docs) to have only one official API. However, Spreadsheet Viewer exposes three kinds of APIs:
-
-1. [[Guide and API: Web Messaging]] - low-level API (`postMessage`, officially called [HTML5 Web Messaging](https://www.w3.org/TR/webmessaging/) API). Who else is using this as the only API:
-   - Plotly: https://github.com/plotly/postMessage-API/blob/master/README.md
-   - Zoho Writer (but not Zoho Sheets): https://www.zoho.com/officeplatform/integrator/api/v1/postmessage-api.html, postMessage API was introduced in 2019
-   - SAP Analytics Designer Web Widget: [PDF docs](https://www.sapanalytics.cloud/postmessage-api-analytics-designer/), [blog](https://www.sapanalytics.cloud/postmessage-api-analytics-designer/) 
-   - Microsoft WOPI: https://wopi.readthedocs.io/en/latest/hostpage.html, https://wopi.readthedocs.io/en/latest/scenarios/postmessage.html
-   - perhaps for performance, `postMessage` can be replaced with direct JS function call if the `iframe` is on the same hostname
-2. [[Guide and API: Client Library]] - high-level SDK to be used in a host app. It will send request messages, receive callback messages. It is JS code that runs in the host app as an abstraction layer over `postMessage` calls that are considered private. Who else is using this as the only API:
-   - PDFTron: https://www.pdftron.com/documentation/web/
-   - PSPDFKit: https://pspdfkit.com/guides/web/current/pspdfkit-for-web/getting-started/
-3. [[Guide and API: REST]] - high-level API (query string parameters). It is relevant when you want to prepare a configuration in a way that can be bookmarked, opened in a new window, passed when `postMessage` is not available, etc.
-   - Zoho Sheets Preview has such API: https://www.zoho.com/officeplatform/integrator/api/v1/zoho-sheet-preview-spreadsheet.html
