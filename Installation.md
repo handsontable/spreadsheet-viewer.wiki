@@ -5,7 +5,7 @@ This page explains how to obtain Spreadsheet Viewer application and how to distr
 
 Spreadsheet Viewer is a web app that runs in an iframe. It is framework-agnostic. 
 
-It is assumed that the integration with the host app is done through the [[JavaScript API]] provided as part of the Spreadsheet Viewer package. The JavaScript API is a ECMAScript module that runs in the host app. It is assumed that the host app uses a bundler, which transpiles the ECMAScript module to code that runs in any supported browser. Other integration options than the JavaScript API are available, too.
+It is assumed that the integration with the host app is done through the [[JavaScript API]] provided as part of the Spreadsheet Viewer package. The JavaScript API is a ECMAScript module that runs in the host app. It is assumed that the host app uses a bundler, which transpiles the ECMAScript module to code that runs in any supported browser. Other integration choices are listed on the page [[API overview]].
 
 Quick start examples are available for:
 
@@ -44,7 +44,7 @@ $ cp SpreadsheetViewer/spreadsheet-viewer/client-library/clientLibrary.js <your-
 
 # Usage
 
-There is currently one way to use the JavaScript API in your project, by importing it as an ES module.
+The simplest way to integrate Spreadsheet Viewer with your app is to import the [[JavaScript API]] as an ES module.
 
 The JavaScript API creates an `<iframe>` as a child of the provided `container` element. The iframe loads the assets located at the provided `assetsUrl`:
 ```js

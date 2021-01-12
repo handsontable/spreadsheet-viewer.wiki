@@ -1,7 +1,7 @@
 As explained on the other pages, Spreadsheet Viewer consists of two main components:
 
 1. The main app, `sv`, ran inside of an `<iframe>`
-2. The [[JavaScript API]], a wrapper for the main app to abstract the Web Messaging API with an easier one to use.
+2. The `client-library` module that implements the [[JavaScript API]]
 
 This means that installing Spreadsheet Viewer on your site securely is relatively straight forward, and we took security precautions in order to not expose your or your users' data.
 
