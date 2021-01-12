@@ -4,7 +4,7 @@
 - API guides
    - [JavaScript API](https://github.com/handsontable/spreadsheet-viewer/wiki/JavaScript-API)
    - [Query String API](https://github.com/handsontable/spreadsheet-viewer/wiki/Query-String-API)
-   - [Web Messaging](https://github.com/handsontable/spreadsheet-viewer/wiki/Guide-and-API%3A-Web-Messaging)
+   - [Web Messaging API](https://github.com/handsontable/spreadsheet-viewer/wiki/Web-Messaging-API)
 - Advanced topics
    - [Product architecture](https://github.com/handsontable/spreadsheet-viewer/wiki/Product-architecture)
    - [Error codes](https://github.com/handsontable/spreadsheet-viewer/wiki/Error-codes)
