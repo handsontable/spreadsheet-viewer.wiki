@@ -8,8 +8,6 @@ This API is asynchronous with bidirectional messaging. One direction is referred
 
 Every message is implemented as a `postMessage` call in which the message is encoded as a JavaScript object. There are two mandatory properties in the object: `name` and `svId`. Other properties are used to carry the details of the message.
 
-This low-level API must be used directly when integrating SV with a native app or any other non-JavaScript app. 
-
 The below [sequence diagram](https://developer.ibm.com/articles/the-sequence-diagram/) illustrates the main intended correspondence between the request messages, the callback messages and the views (🏗 this is still work in progress):
 
 ![sequence-diagram](https://user-images.githubusercontent.com/566463/81812978-2d084000-9527-11ea-9737-47046a8cdaf4.png)
