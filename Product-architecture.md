@@ -41,7 +41,7 @@ The user experience of what's inside our `iframe`.
 
 This layer runs on the client. There are three APIs to communicate with the Presentation layer on different levels:
 - [[JavaScript API]]
-- [[Guide and API: Web Messaging]]
+- [[Web Messaging API]]
 - [[Query String API]]
 
 Technology: React (integrates with any client-side framework, because it's in an iframe)
