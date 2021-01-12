@@ -1,3 +1,5 @@
+### Table of Contents
+
 - [Installation](https://github.com/handsontable/spreadsheet-viewer/wiki/Installation)
 - API guides
    - [Client Library](https://github.com/handsontable/spreadsheet-viewer/wiki/Guide-and-API%3A-Client-Library)
