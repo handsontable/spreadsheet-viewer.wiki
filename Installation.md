@@ -65,11 +65,7 @@ SpreadsheetViewer({
   });
 ```
 
-Please refer to the page [[JavaScript API]] for more detailed usage instructions.
-
-## Importing the polyfills
-
-If you wish to support IE11, it is recommended to run the code above through a bundler like Webpack or Parcel. The bundler will replace the ES module import with a method that works in your setup. Your project should be configured to include two polyfills for IE11: `Promise` and `Object.assign`. The Angular, React and Vue quick start examples work in IE11 thanks to the bundler that adds these polyfills.
+Please refer to the page [[JavaScript API]] for more detailed usage instructions, including information about the polyfills needed to support IE11.
 
 # Deployment
 

@@ -2,9 +2,9 @@ Spreadsheet Viewer comes with an official JavaScript API, which is used to insta
 
 The JavaScript API is very easy to use. As a developer, integrating Spreadsheet Viewer into your app, you need to prepare a DOM node that is a container the viewer and pass a reference to that node to the function `SpreadsheetViewer`. When the promise returned by `SpreadsheetViewer` is resolved, you can use helper methods to pass a spreadsheet file to the viewer and observe interaction events.
 
-JavaScript API uses ES6 [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise). `Promise` is available in any modern JavaScript engine. However, it is not available natively in IE11. If your app supports IE11, your code must load a polyfill that includes `Promise`.
-
 Usage of the JavaScript API is presented in the Quick Start examples included in the Spreadsheet Viewer [[ZIP package|Installation]].
+
+If you wish to support IE11, it is recommended to transpile the JavaScript API module with a bundler like Webpack or Parcel. The bundler will replace the ES module import with a method that works in your setup. Your project should be configured to include two polyfills for IE11: `Promise` and `Object.assign`. The Angular, React and Vue quick start examples work in IE11 thanks to the bundler that adds these polyfills.
 
 ---------
 
