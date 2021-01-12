@@ -1,16 +1,14 @@
-🧪 The Web Messaging API is experimental. We advise the customers to use the [[JavaScript API]].
+💁 We encourage the customers to use the [[Query String API]], or the [[JavaScript API]] if they integrate Spreadsheet Viewer with an app that is implemented in JavaScript or TypeScript. Web Messaging API is a lower-level API that should be used with other languages or native apps.
 
 -------
 
-Spreadsheet Viewer is designed to be used in an iframe or a window and be controlled from the outside code. For that, it implements a low-level Web Messaging API ([see the MSN docs about `postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage)). This is a cross-document messaging defined in the HTML standard. However, this API is stateless and asynchronous, which may be confusing when integrating with your app. For that reason, we have created a high-level [[JavaScript API]] with a simpler, Promise-driven interface.
+Spreadsheet Viewer is designed to be used in an iframe or a window and be controlled from the outside code. For that, it implements a low-level Web Messaging API ([see the MSN docs about `postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage)), a cross-document messaging interface defined in the HTML standard. 
 
-The messaging is bidirectional. One direction is referred to as "request messages" (from host to SV), the second direction is referred to as "callback messages" (from SV to host). 
+This API is asynchronous with bidirectional messaging. One direction is referred to as "request messages" (from host to SV), the second direction is referred to as "callback messages" (from SV to host). 
 
 Every message is implemented as a `postMessage` call in which the message is encoded as a JavaScript object. There are two mandatory properties in the object: `name` and `svId`. Other properties are used to carry the details of the message.
 
 This low-level API must be used directly when integrating SV with a native app or any other non-JavaScript app. 
-
-The documentation for the low-level API is considered private, however, it can be made available to customers upon request. 
 
 The below [sequence diagram](https://developer.ibm.com/articles/the-sequence-diagram/) illustrates the main intended correspondence between the request messages, the callback messages and the views (🏗 this is still work in progress):
 

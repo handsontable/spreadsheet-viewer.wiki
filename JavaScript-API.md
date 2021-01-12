@@ -1,4 +1,4 @@
-Spreadsheet Viewer comes with an official JavaScript API, which is a JavaScript module that wraps around our low-level [[Web Messaging API]].
+Spreadsheet Viewer comes with an official JavaScript API, which is used to instantiate and control the Spreadsheet Viewer's iframe from your JavaScript app.
 
 The JavaScript API is very easy to use. As a developer, integrating Spreadsheet Viewer into your app, you need to prepare a DOM node that is a container the viewer and pass a reference to that node to the function `SpreadsheetViewer`. When the promise returned by `SpreadsheetViewer` is resolved, you can use helper methods to pass a spreadsheet file to the viewer and observe interaction events.
 
