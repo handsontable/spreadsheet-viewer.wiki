@@ -5,7 +5,7 @@ This page explains how to obtain Spreadsheet Viewer application and how to distr
 
 Spreadsheet Viewer is a web app that runs in an iframe. It is framework-agnostic. 
 
-It is assumed that the integration with the host app is done through [[Client Library|Guide and API: Client Library]] provided as part of the Spreadsheet Viewer package. The Client Library is a ECMAScript module that runs in the host app. It is assumed that the host app uses a bundler, which transpilers the ECMAScript module to code that runs in any supported browser. Other integration options than the Client Library are available, too.
+It is assumed that the integration with the host app is done through [[Client Library|Guide and API: Client Library]] provided as part of the Spreadsheet Viewer package. The Client Library is a ECMAScript module that runs in the host app. It is assumed that the host app uses a bundler, which transpiles the ECMAScript module to code that runs in any supported browser. Other integration options than the Client Library are available, too.
 
 Quick start examples are available for:
 
