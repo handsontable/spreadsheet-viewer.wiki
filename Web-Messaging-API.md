@@ -90,7 +90,7 @@ Properties:
 Example:
 
 ```js
-// get a message from SpreadsheetViewer iframe
+// get a message from Spreadsheet Viewer iframe
 window.addEventListener('message', function(e) {
   if (e.data.name === 'activeSheetChanged') {
     var sheet = e.data.sheet

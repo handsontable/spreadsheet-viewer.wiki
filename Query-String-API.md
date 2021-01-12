@@ -1,4 +1,4 @@
-To instruct SpreadsheetViewer to boot into a specific state directly upon loading, you can use the Query String API. The amount of commands is not as rich as in the [[JavaScript API]], however, it has a benefit - you can get SpreadsheetViewer to render a specific sheet of a workbook without relying on asynchronous communication. We use this API in testing.
+To instruct Spreadsheet Viewer to boot into a specific state directly upon loading, you can use the Query String API. The amount of commands is not as rich as in the [[JavaScript API]], however, it has a benefit - you can get Spreadsheet Viewer to render a specific sheet of a workbook without relying on asynchronous communication. We use this API in testing.
 
 ---------
 
