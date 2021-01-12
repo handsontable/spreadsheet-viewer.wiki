@@ -9,7 +9,7 @@ It is assumed that the integration with the host app is done through the [[JavaS
 
 Quick start examples are available for:
 
-<img src="https://raw.githubusercontent.com/wiki/handsontable/spreadsheet-viewer/img/frameworks.png" width="500">
+<img src="./img/frameworks.png" width="500">
 
 
 # Downloading the ZIP package
