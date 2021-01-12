@@ -44,8 +44,6 @@ This layer runs on the client. There are three APIs to communicate with the Pres
 - [[Guide and API: Web Messaging]]
 - [[Query String API]]
 
-In the future: There might be a helper function that finds links to supported document formats and creates opens Spreadsheet Viewer for them. (https://github.com/handsontable/spreadsheet-viewer-dev/issues/477)
-
 Technology: React (integrates with any client-side framework, because it's in an iframe)
 
 ## 🏗️ Desired architecture diagram

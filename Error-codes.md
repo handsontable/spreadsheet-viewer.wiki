@@ -20,12 +20,3 @@ Possible error codes that the end-user can see on the crash screen:
 | `INVALID_REQUEST_MESSAGE_ERROR` | Shown if a Web Messaging API request message with an invalid format was sent to the app. |
 | `INVALID_QUERY_STRING_API_PARAMETER_ERROR` | Shown if [[Query String API]] parameters are invalid. |
 | `UNKNOWN_ERROR` | Any other error that gets thrown in the app. |
-
-### Additional error codes planned in future
-
-Possible error codes that the end-user can see on the crash screen that are planned in the upcoming releases:
-
-|Error code|Description|
-|----------|-----------|
-| `XLSX_PARSER_ERROR` | Will be added in https://github.com/handsontable/spreadsheet-viewer-dev/issues/563 (far future) |
-| `XLS_PARSER_ERROR` | Will be added in https://github.com/handsontable/spreadsheet-viewer-dev/issues/563 (far future) |

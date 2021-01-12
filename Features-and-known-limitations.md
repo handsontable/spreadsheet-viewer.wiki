@@ -54,7 +54,7 @@ As with any Web-based product, Spreadsheet Viewer’s performance is limited by 
 
 Our team is dedicated to investigate any failures and improve the product in the subsequent releases.
 
-Below is a list of known limitations that are not considered bugs. To browse our plans for fixing known bugs, see https://github.com/handsontable/spreadsheet-viewer-dev/issues
+Below is a list of known limitations that are not considered bugs.
 
 ### Globalization
 
