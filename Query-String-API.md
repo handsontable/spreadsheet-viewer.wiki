@@ -15,6 +15,7 @@ Parameter | Description
 `sheet` | optionally, a number, starting from 0, representing the index of the sheet within the document that will be open after the file loads. Default value: `0`
 `themeStylesheet` | optionally, a string representing the name of the built-in theme (color scheme) which can be either `light` or `dark`. Default value: `dark`
 `fileName` | optionally, a string representing a file name of the current workbook. If the file name is not provided and `workbookUrl` is an HTTP(S) URL, the app considers the last segment of the URL as the file name (after the last `/`). Otherwise, if the file name cannot be determined, the app will show "Unnamed file" as the file name.
+`svId` | optionally, a string to be used as the unique identifier of the Spreadsheet Viewer instance. If unset, a random string will be created automatically before sending the first [[callback message|Web Messaging API]].
 `flags` | optionally and recommend to use it carefully. Flags enable experimental features, each flag should be separated by coma `,`. Current available flags: `charts`. [Extensive description is below](#feature-flags). 
 
 Example URL: http://localhost:5000/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx

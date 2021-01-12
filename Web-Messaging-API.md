@@ -8,7 +8,7 @@ This interface allows controlling Spreadsheet Viewer using `postMessage` from an
 
 This API is asynchronous with bidirectional messaging. One direction is referred to as "request messages" (from host to SV), the second direction is referred to as "callback messages" (from SV to host). 
 
-There are two mandatory properties in the object: `name` and `svId`. Other properties are used to carry the details of the message.
+There is one mandatory property in a request message: `name`. There are two mandatory properties in a callback message: `name` and `svId`. Other properties are used to carry the details of the message.
 
 ---------
 
@@ -79,6 +79,7 @@ The callback from Spreadsheet Viewer emitted when a sheet is changed by the end-
 Properties:
 
 - `name`: `activeSheetChanged`
+- `svId`: a unique identifier of the Spreadsheet Viewer instance (see [[Query String API]])
 - `sheet`: a number, starting from 0, representing the index of the sheet within the document
 
 Example:
@@ -98,6 +99,7 @@ The callback from Spreadsheet Viewer emitted when cells are selected by the end-
 Properties:
 
 - `name`: `cellSelectionChanged`
+- `svId`: a unique identifier of the Spreadsheet Viewer instance (see [[Query String API]])
 - `range`: an array of four numbers. Each number, starting from 0, represents in order: starting row, starting column, ending row, ending column.
 
 ```js
