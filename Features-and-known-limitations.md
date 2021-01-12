@@ -1,17 +1,52 @@
-👷 The below lists of features and known limitations should be kept in sync with the `develop` branch. Developers, please update it on regular basis when you merge PRs.
-
 ## Features
 
-Below is a list of existing features. To browse plans about future features, see https://github.com/handsontable/spreadsheet-viewer-dev/issues
+Below is a list of existing features.
 
-- Text cell formatting (font family)
-- Cell borders
-- Experimental charts support
-- _(TODO add more features that are verifiable using the test files)_
-- Bundle size
-- Programming stack
-- Locale
-- Browser support
+### File formats
+
+- Current Microsoft: XLSX, XLTX
+
+### Developer experience
+
+- Two built-in color themes (dark, light) with configuration
+- Support for IE 11, EdgeHTML and modern browsers
+- Quick Start for Angular, React, Vue, and plain JavaScript
+- Client library
+- Parsing in Web Worker
+- Support for mobile and tablet
+
+### UX
+
+- Toolbar with basic buttons
+- Worksheet tab navigation
+- Copy to clipboard
+- Compatible fallback fonts included
+- Frozen panes
+- Merged cells
+- Render result of formulas
+
+### Formatting
+
+- Cell formats
+- Number and date formats
+- Built-in table styles
+- Cell borders: Solid lines
+- Cell background color: Solid fill
+
+### Cell text alignment
+
+- Horizontal alignment
+- Vertical alignment
+- Word wrap
+
+### Objects
+
+- Embedded basic image formats
+
+### Experimental features, available behind a flag
+
+- Legacy Microsoft file formats: XLS, XLST
+- Charts: Line, Area, Bar, Pie
 
 ## Known limitations
 
@@ -24,6 +59,8 @@ Below is a list of known limitations that are not considered bugs. To browse our
 ### Globalization
 
 The numbers and dates are displayed using English (United States) locale.
+
+User interface is in English.
 
 ### Formulas
 
