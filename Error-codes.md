@@ -10,7 +10,7 @@ Possible error codes that the end-user can see on the crash screen:
 | `PARSER_ERROR` | An error was thrown in the parser, due to an invalid file. |
 | `INTERPRETER_ERROR` | The interpreter that translates the parsed data model into settings for the on-screen components threw an error. |
 | `RENDER_ERROR` | The data grid component failed rendering the interpreted configuration. |
-| `FILE_LOADING_STATUS_ERROR` | The server where a workbook was being from returned a non-200 status code.
+| `FILE_LOADING_STATUS_ERROR` | The server returned a non-200 status code for the workbook request.
 | `FILE_LOADING_TIMEOUT_ERROR` | File has been downloading for longer than 30 seconds. |
 | `FILE_LOADING_MIME_TYPE_ERROR` | A file has begun downloading, but the supported `content-type` header doesn't match any of the supported mime types. |
 | `FILE_LOADING_NETWORK_ERROR` | Any network error that caused the file download to fail. Most likely CORS issues
