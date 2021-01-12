@@ -2,7 +2,7 @@
 
 - [Installation](https://github.com/handsontable/spreadsheet-viewer/wiki/Installation)
 - API guides
-   - [Client Library](https://github.com/handsontable/spreadsheet-viewer/wiki/Guide-and-API%3A-Client-Library)
+   - [JavaScript API](https://github.com/handsontable/spreadsheet-viewer/wiki/JavaScript-API)
    - [REST](https://github.com/handsontable/spreadsheet-viewer/wiki/Guide-and-API%3A-REST)
    - [Web Messaging](https://github.com/handsontable/spreadsheet-viewer/wiki/Guide-and-API%3A-Web-Messaging)
 - Advanced topics

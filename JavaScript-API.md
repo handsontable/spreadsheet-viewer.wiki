@@ -1,20 +1,20 @@
-Spreadsheet Viewer comes with an official Client Library, which is a JavaScript module that wraps around our [[low-level Web Messaging API|Guide and API: Web Messaging]].
+Spreadsheet Viewer comes with an official JavaScript API, which is a JavaScript module that wraps around our [[low-level Web Messaging API|Guide and API: Web Messaging]].
 
-The Client Library is very easy to use. As a developer, integrating Spreadsheet Viewer into your app, you need to prepare a DOM node that is a container the viewer and pass a reference to that node to the function `SpreadsheetViewer`. When the promise returned by `SpreadsheetViewer` is resolved, you can use helper methods to pass a spreadsheet file to the viewer and observe interaction events.
+The JavaScript API is very easy to use. As a developer, integrating Spreadsheet Viewer into your app, you need to prepare a DOM node that is a container the viewer and pass a reference to that node to the function `SpreadsheetViewer`. When the promise returned by `SpreadsheetViewer` is resolved, you can use helper methods to pass a spreadsheet file to the viewer and observe interaction events.
 
-Client Library has a convenient API that uses ES6 [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise). `Promise` is available in any modern JavaScript engine. However, it is not available natively in IE11. If your app supports IE11, your code must load a polyfill that includes `Promise`. In our demo, we are using CoreJS 2 polyfill for that ([example](https://github.com/handsontable/spreadsheet-viewer-dev/blob/d102c49a0f8415bf2b6f0f5a36f2cfeddcc01c8d/src/drag-drop-demo/utils/polyfills.ts#L4)), but other polyfills are equally good.
+JavaScript API uses ES6 [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise). `Promise` is available in any modern JavaScript engine. However, it is not available natively in IE11. If your app supports IE11, your code must load a polyfill that includes `Promise`. In our demo, we are using CoreJS 2 polyfill for that ([example](https://github.com/handsontable/spreadsheet-viewer-dev/blob/d102c49a0f8415bf2b6f0f5a36f2cfeddcc01c8d/src/drag-drop-demo/utils/polyfills.ts#L4)), but other polyfills are equally good.
 
-Usage of the Client Library is presented in the Quick Start examples included in the Spreadsheet Viewer [[ZIP package|Installation]].
+Usage of the JavaScript API is presented in the Quick Start examples included in the Spreadsheet Viewer [[ZIP package|Installation]].
 
 ---------
 
-# Client Library API Reference
+# JavaScript API Reference
 
 ## SpreadsheetViewer(configuration)
 
 `function SpreadsheetViewer(configuration): Promise<SpreadsheetViewerInstance>`
 
-The basis of the Client Library is the `SpreadsheetViewer` function that takes a `configuration` object as the parameter and returns a promise of a `SpreadsheetViewerInstance` object.
+The basis of the JavaScript API is the `SpreadsheetViewer` function that takes a `configuration` object as the parameter and returns a promise of a `SpreadsheetViewerInstance` object.
 
 The `configuration` object describes the environment in which the Spreadsheet Viewer iframe will be installed. It contains the following properties:
 

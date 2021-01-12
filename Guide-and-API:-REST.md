@@ -4,13 +4,13 @@ To instruct SpreadsheetViewer to boot into a specific state directly upon loadin
 
 # REST API Reference
 
-All parameters in REST API are optional because the SV frame can be driven without them using the [[Client Library API|Guide and API: Client Library]].
+All parameters in REST API are optional because the SV frame can be driven without them using the [[JavaScript API]].
 
 There are only a handful supported URL query string parameters, all of which are listed below:
 
 Parameter | Description
 ------|------
-`workbookUrl` | optionally, a URL to a workbook file. It must be an HTTP or HTTPS URL. Note: Data URL nor ArrayBuffer are not supported in the REST API, however, they are supported in [[Guide and API: Client Library]] and [[Guide and API: Web Messaging]].
+`workbookUrl` | optionally, a URL to a workbook file. It must be an HTTP or HTTPS URL. Note: Data URL nor ArrayBuffer are not supported in the REST API, however, they are supported in [[JavaScript API]] and [[Guide and API: Web Messaging]].
 `licenseKey` | optionally, a string representing Spreadsheet Viewer license key. Default value: empty string (meaning: unlicensed)
 `sheet` | optionally, a number, starting from 0, representing the index of the sheet within the document that will be open after the file loads. Default value: `0`
 `themeStylesheet` | optionally, a string representing the name of the built-in theme (color scheme) which can be either `light` or `dark`. Default value: `dark`

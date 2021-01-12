@@ -11,7 +11,7 @@ Below is a list of existing features.
 - Two built-in color themes (dark, light) with configuration
 - Support for IE 11, EdgeHTML and modern browsers
 - Quick Start for Angular, React, Vue, and plain JavaScript
-- Client library
+- JavaScript API
 - Parsing in Web Worker
 - Support for mobile and tablet
 

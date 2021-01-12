@@ -40,7 +40,7 @@ Technology: React, Handsontable, BizCharts.
 The user experience of what's inside our `iframe`.
 
 This layer runs on the client. There are three APIs to communicate with the Presentation layer on different levels:
-- [[Guide and API: Client Library]]
+- [[JavaScript API]]
 - [[Guide and API: Web Messaging]]
 - [[Guide and API: REST]]
 

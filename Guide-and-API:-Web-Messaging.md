@@ -1,14 +1,14 @@
-🧪 The Web Messaging API is experimental. We advise the customers to use the Client Library API.
+🧪 The Web Messaging API is experimental. We advise the customers to use the [[JavaScript API]].
 
 -------
 
-Spreadsheet Viewer is designed to be used in an iframe or a window and be controlled from the outside code. For that, it implements a low-level Web Messaging API ([see the MSN docs about `postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage)). This is a cross-document messaging defined in the HTML standard. However, this API is stateless and asynchronous, which may be confusing when integrating with your app. For that reason, we have created a [[high-level Client Library API|Guide and API: Client Library]] with a simpler, Promise-driven interface.
+Spreadsheet Viewer is designed to be used in an iframe or a window and be controlled from the outside code. For that, it implements a low-level Web Messaging API ([see the MSN docs about `postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage)). This is a cross-document messaging defined in the HTML standard. However, this API is stateless and asynchronous, which may be confusing when integrating with your app. For that reason, we have created a high-level [[JavaScript API]] with a simpler, Promise-driven interface.
 
 The messaging is bidirectional. One direction is referred to as "request messages" (from host to SV), the second direction is referred to as "callback messages" (from SV to host). 
 
 Every message is implemented as a `postMessage` call in which the message is encoded as a JavaScript object. There are two mandatory properties in the object: `name` and `svId`. Other properties are used to carry the details of the message.
 
-This low-level API is not as easy to use as a high-level [client library](https://github.com/handsontable/spreadsheet-viewer-demo/issues/290), however, it is required to implement the client library, as well as it must be used directly when integrating SV with a native app. 
+This low-level API must be used directly when integrating SV with a native app or any other non-JavaScript app. 
 
 The documentation for the low-level API is considered private, however, it can be made available to customers upon request. 
 
