@@ -42,7 +42,7 @@ The user experience of what's inside our `iframe`.
 This layer runs on the client. There are three APIs to communicate with the Presentation layer on different levels:
 - [[JavaScript API]]
 - [[Guide and API: Web Messaging]]
-- [[Guide and API: REST]]
+- [[Query String API]]
 
 In the future: There might be a helper function that finds links to supported document formats and creates opens Spreadsheet Viewer for them. (https://github.com/handsontable/spreadsheet-viewer-dev/issues/477)
 

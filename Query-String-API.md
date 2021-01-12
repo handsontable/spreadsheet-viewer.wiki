@@ -1,16 +1,16 @@
-To instruct SpreadsheetViewer to boot into a specific state directly upon loading, you can use the REST API. The amount of commands is not as rich as in the [[Web Messaging API|Guide and API: Web Messaging]], however, it has a benefit - you can get SpreadsheetViewer to render a specific sheet of a workbook without relying on asynchronous `postMessage` communication. We use this API in testing.
+To instruct SpreadsheetViewer to boot into a specific state directly upon loading, you can use the Query String API. The amount of commands is not as rich as in the [[Web Messaging API|Guide and API: Web Messaging]], however, it has a benefit - you can get SpreadsheetViewer to render a specific sheet of a workbook without relying on asynchronous `postMessage` communication. We use this API in testing.
 
 ---------
 
-# REST API Reference
+# Query String API Reference
 
-All parameters in REST API are optional because the SV frame can be driven without them using the [[JavaScript API]].
+All parameters in Query String API are optional because the SV frame can be driven without them using the [[JavaScript API]].
 
 There are only a handful supported URL query string parameters, all of which are listed below:
 
 Parameter | Description
 ------|------
-`workbookUrl` | optionally, a URL to a workbook file. It must be an HTTP or HTTPS URL. Note: Data URL nor ArrayBuffer are not supported in the REST API, however, they are supported in [[JavaScript API]] and [[Guide and API: Web Messaging]].
+`workbookUrl` | optionally, a URL to a workbook file. It must be an HTTP or HTTPS URL. Note: Data URL nor ArrayBuffer are not supported in the Query String API, however, they are supported in [[JavaScript API]] and [[Guide and API: Web Messaging]].
 `licenseKey` | optionally, a string representing Spreadsheet Viewer license key. Default value: empty string (meaning: unlicensed)
 `sheet` | optionally, a number, starting from 0, representing the index of the sheet within the document that will be open after the file loads. Default value: `0`
 `themeStylesheet` | optionally, a string representing the name of the built-in theme (color scheme) which can be either `light` or `dark`. Default value: `dark`
@@ -28,7 +28,7 @@ Feature flags (called also experimental flags) enable experimental features whic
 *As default all flags are turned off.*
 
 How to enable?
-* To enable one please use RestAPI `?flags=FLAG_NAME`. 
+* To enable one please use Query String API parameter `?flags=FLAG_NAME`. 
 * In the case of using more than one flags it's require to separate it by coma char (`,`), for instance `?flags=FLAG_NAME,FLAG_NAME_2,FLAG_NAME_3`. 
 * Any other way to define array param in query string is not acceptable as design (f/i. `?flags[]=FLAG_NAME`).
 

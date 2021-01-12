@@ -19,7 +19,7 @@ The basis of the JavaScript API is the `SpreadsheetViewer` function that takes a
 The `configuration` object describes the environment in which the Spreadsheet Viewer iframe will be installed. It contains the following properties:
 
 - `container` - Required. A DOM element (preferably an empty div), where the Spreadsheet Viewer iframe will be injected. This DOM element can be styled upon your liking. It will be fully filled with a borderless iframe.
-- `assetsUrl` - Required. The URL to the `index.html` file of the Spreadsheet Viewer frame. The URL should end with `index.html` (and, optionally, with a URL query string for the [[REST API|Guide and API: REST]] parameters)). The URL can either be absolute or relative to the web address that is visible in the browser's address bar of your app. If the assets are served from a different origin (for strict security), make sure that the server includes proper CORS headers.
+- `assetsUrl` - Required. The URL to the `index.html` file of the Spreadsheet Viewer frame. The URL should end with `index.html` (and, optionally, with a URL query string for the [[Query String API]] parameters)). The URL can either be absolute or relative to the web address that is visible in the browser's address bar of your app. If the assets are served from a different origin (for strict security), make sure that the server includes proper CORS headers.
 
 The return value is a promise that resolves with a `SpreadsheetViewerInstance` object, when the iframe's static application assets (internal CSS, JS files) are fully loaded and available for use.
 

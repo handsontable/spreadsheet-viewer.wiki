@@ -18,7 +18,7 @@ Possible error codes that the end-user can see on the crash screen:
 | `WORKER_CACHE_INTEGRITY_ERROR` | Internal error for when worker's file cache fails to work as expected. Should never be thrown but is used as a sanity check. |
 | `SHEET_LIMIT_ERROR` | Shown if a workbook with over 100 sheets was passed to the app. |
 | `INVALID_REQUEST_MESSAGE_ERROR` | Shown if a Web Messaging API request message with an invalid format was sent to the app. |
-| `INVALID_REST_API_PARAMETER_ERROR` | Shown if rest API parameters are invalid. |
+| `INVALID_QUERY_STRING_API_PARAMETER_ERROR` | Shown if [[Query String API]] parameters are invalid. |
 | `UNKNOWN_ERROR` | Any other error that gets thrown in the app. |
 
 ### Additional error codes planned in future
