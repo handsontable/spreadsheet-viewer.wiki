@@ -14,7 +14,9 @@ Quick start examples are available for:
 
 # Downloading the ZIP package
 
-Spreadsheet Viewer is distributed as a ZIP package (file name `SpreadsheetViewer.zip`) with the following contents:
+Spreadsheet Viewer is distributed as a ZIP package (file name `SpreadsheetViewer.zip`) attached to the [Release Notes](https://github.com/handsontable/spreadsheet-viewer/releases).
+
+The ZIP package has the following contents:
 
 - `./Spreadsheet Viewer.pdf` - a product brochure that presents the main use cases and features
 - `./spreadsheet-viewer/client-library/clientLibrary.js` - a build an ECMAScript module of the [[JavaScript API]]
