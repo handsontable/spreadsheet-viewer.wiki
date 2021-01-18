@@ -13,3 +13,8 @@
    - [Customization](https://github.com/handsontable/spreadsheet-viewer/wiki/Customization)
 - [Features and known limitations](https://github.com/handsontable/spreadsheet-viewer/wiki/Features-and-known-limitations)
 - [Open-source licenses](https://github.com/handsontable/spreadsheet-viewer/wiki/Open-source-licenses)
+
+### Get in touch
+
+- **[Contact our sales team](https://handsontable.com/get-a-quote)**
+- **[Get technical support](https://handsontable.com/contact?category=technical_support)**
