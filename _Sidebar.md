@@ -16,5 +16,5 @@
 
 ### Get in touch
 
-- **[Contact our sales team](https://handsontable.com/get-a-quote)**
-- **[Get technical support](https://handsontable.com/contact?category=technical_support)**
+- [Contact the sales team](https://handsontable.com/get-a-quote)
+- [Get technical support](https://handsontable.com/contact?category=technical_support)
