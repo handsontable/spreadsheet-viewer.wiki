@@ -28,7 +28,7 @@ After the 30-day trial period, you will be asked to purchase the commercial lice
 
 ## Get in touch
 
-- **[Contact the sales team](https://handsontable.com/get-a-quote)**
+- **[Contact sales](https://handsontable.com/get-a-quote)**
 - **[Get technical support](https://handsontable.com/contact?category=technical_support)**
 
 ------
