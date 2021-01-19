@@ -71,6 +71,8 @@ Arguments:
 
 Selects the given cells in the current workbook.
 
+Note: Currently, this method does not work if it is called before a workbook has been loaded. Wait for `activeSheetChanged` event before calling this method (issue 473).
+
 Arguments:
 
 - `range` - Required. `[number, number, number, number]` - `[startRow, startCol, endRow, endCol]`. Specifies a range of the cells to be selected.
