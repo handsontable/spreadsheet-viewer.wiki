@@ -1,5 +1,3 @@
-![](https://imgur.com/VzKSk7o.png)
-
 ## Layer 0: `Controller`
 
 Entry point (controller) that controls the passing of data between layers. There is no React on this level, only:
@@ -29,26 +27,26 @@ Key objectives:
 
 ## Layer 2: `Interpreter` layer
 
-Interprets the spreadsheet data and turns it into a Handsontable settings object for each worksheet, including configuration for chart renderers.
+Interprets the spreadsheet data and turns it into a Handsontable data grid settings object for each worksheet, including configuration for chart renderers.
 
 This layer runs on the client. It is an implementation detail so it does not need a public API.
 
-Technology: React, Handsontable, BizCharts.
+Technology: React, [Handsontable](https://handsontable.com/), BizCharts.
 
 ## Layer 3: `Presentation` layer
 
 The user experience of what's inside our `iframe`.
 
-This layer runs on the client. All the public [[API overview|APIs]] are implemented on this layer.
+This layer runs on the client. All the public [[APIs|API overview]] are implemented on this layer.
 
 Technology: React (integrates with any client-side framework, because it's in an iframe)
 
-## 🏗️ Desired architecture diagram
+## Diagrams
 
-### Basic: client-side only
+### How Spreadsheet Viewer fits in your app
 
 ![img](./img/arch_client.png)
 
-### Advanced: client-side with server acceleration
+### Communication diagram
 
-![img](./img/arch_client_server.png)
+![](https://imgur.com/VzKSk7o.png)
