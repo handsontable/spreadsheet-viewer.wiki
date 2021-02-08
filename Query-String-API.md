@@ -1,4 +1,4 @@
-To instruct Spreadsheet Viewer iframe's `index.html` to boot into a specific state directly upon loading, you can use the Query String API. The amount of commands is not as rich as in the [[JavaScript API]], however, it has a benefit - you can get Spreadsheet Viewer to render a specific sheet of a workbook without relying on asynchronous communication. We use this API in testing.
+To instruct [[frame assets]] entry point to boot into a specific state directly upon loading, you can use the Query String API. The amount of commands is not as rich as in the [[JavaScript API]], however, it has a benefit - you can get Spreadsheet Viewer to render a specific sheet of a workbook without relying on asynchronous communication. We use this API in testing.
 
 ---------
 
@@ -18,9 +18,9 @@ Parameter | Description
 `svId` | optionally, a string to be used as the unique identifier of the Spreadsheet Viewer instance. If unset, a random string will be created automatically before sending the first [[callback message|Web Messaging API]].
 `flags` | optionally and recommend to use it carefully. Flags enable experimental features, each flag should be separated by coma `,`. Current available flags: `charts`. [Extensive description is below](#feature-flags). 
 
-Example URL: http://localhost:5000/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx
+Example URL: http://localhost:8080/spreadsheet-viewer/sv/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx
 
-Example URL with feature flags: http://localhost:5000/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx?flags=charts
+Example URL with feature flags: http://localhost:8080/spreadsheet-viewer/sv/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx?flags=charts
 
 ## Feature flags
 
