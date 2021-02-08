@@ -3,19 +3,19 @@ Throughout this documentation, we use the term "frame assets". By this, we mean 
 - a trial build of the Spreadsheet Viewer app that is distributed in the `spreadsheet-viewer/sv` subdirectory of the release ZIP package
 - a customized build of the Spreadsheet Viewer app (see [[Customization]])
 
-## Frame assets contents
+## Entry file and other contents
 
 The following screenshot shows the list of all frame assets contents as of the version 1.0.0:
 
 ![img](./img/frame_assets.png)
 
-Among these files, `index.html` is an important one, because it is the file that is an endpoint of all our APIs:
+Among these files, `index.html` is worth noting as the **frame assets entry point**. This file is important because it is an entry point of all our APIs:
 
 - if you are using [[JavaScript API]], `assetsUrl` must be a URL to this file
 - if you are using [[Web Messaging API]], this is the file that you must load in a frame or window in order to send and receive messages
 - if you are using [[Query String API]], this is the file to which you will add parameters using an HTTP query string
 
-You can recognize this `index.html` by the fact that when accessed directly, it displays a dull "Hello, developer!" message as presented by the below screenshot. Don't worry, this message is not visible when any of the above APIs is used.
+You can recognize this entry point `index.html` by the fact that when accessed directly, it displays a rather dull "Hello, developer!" message as presented by the below screenshot. Don't worry, this message is not visible when any of the above APIs is used.
 
 ![img](./img/frame_assets_index_html.png)
 
@@ -27,7 +27,7 @@ Spreadsheet Viewer frame assets can be deployed onto any static file web server,
 
 ## Caching headers
 
-All file names, except `sv/index.html`, are content-hashed. This means that the file names contain hashes derived from the file content and it is encouraged to use aggressive HTTP caching headers with the `css`, `js`, `woff`, `woff2` files. For example:
+All file names, except for the entry point (`index.html`), are content-hashed. This means that the file names contain hashes derived from the file content and it is encouraged to use aggressive HTTP caching headers with the `css`, `js`, `woff`, `woff2` files. For example:
 
 ```
 Cache-Control: max-age=31536000
