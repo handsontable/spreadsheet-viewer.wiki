@@ -15,6 +15,10 @@ Among these files, `index.html` is an important one, because it is the file that
 - if you are using [[Web Messaging API]], this is the file that you must load in a frame or window in order to send and receive messages
 - if you are using [[Query String API]], this is the file to which you will add parameters using an HTTP query string
 
+You can recognize this `index.html` by the fact that when accessed directly, it displays a dull "Hello, developer!" message as presented by the below screenshot. Don't worry, this message is not visible when any of the above APIs is used.
+
+![img](./img/frame_assets_index_html.png)
+
 Other files include CSS (stylesheets for the presentation layer), JS (scripts for the parser, interpreter, and presentation layers), WOFF and WOFF2 (web fonts).
 
 ## Deployment
