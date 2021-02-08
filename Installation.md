@@ -20,7 +20,7 @@ The ZIP package has the following contents:
 
 - `./Spreadsheet Viewer.pdf` - a product brochure that presents the main use cases and features
 - `./spreadsheet-viewer/client-library/clientLibrary.js` - a build an ECMAScript module of the [[JavaScript API]]
-- `./spreadsheet-viewer/sv` - a default, uncustomized build of the Spreadsheet Viewer iframe assets
+- `./spreadsheet-viewer/sv` - a trial build of the [[frame assets]]
 - `./examples/js` - a quick start example for plain JavaScript
 - `./examples/react` - a quick start example for React
 - `./examples/angular` - a quick start example for Angular
@@ -36,7 +36,7 @@ Follow the steps:
 # 1. Extract the ZIP package
 $ unzip -d SpreadsheetViewer SpreadsheetViewer.zip
 
-# 2. Copy the output from `dist/sv/` into the *static* assets of your project exposed on a web server
+# 2. Copy the trial build of the [[frame assets]] into the *static* assets of your project exposed on a web server
 $ cp -r SpreadsheetViewer/spreadsheet-viewer/sv <your-project>/static/sv
 
 # 3. Copy the JavaScript API module into your JavaScript source code
@@ -48,7 +48,7 @@ $ cp SpreadsheetViewer/spreadsheet-viewer/client-library/clientLibrary.js <your-
 
 The simplest way to integrate Spreadsheet Viewer with your app is to import the [[JavaScript API]] as an ES module.
 
-The JavaScript API creates an `<iframe>` as a child of the provided `container` element. The iframe loads the assets located at the provided `assetsUrl`:
+The JavaScript API creates an `<iframe>` as a child of the provided `container` element. The iframe loads the [[frame assets]] from the URL given to the configuration option `assetsUrl`:
 ```js
 import { SpreadsheetViewer } from './clientLibrary';
 
@@ -69,26 +69,4 @@ SpreadsheetViewer({
 
 Please refer to the page [[JavaScript API]] for more detailed usage instructions, including information about the polyfills needed to support IE11.
 
-# Deployment
-
-Spreadsheet Viewer assets can be deployed onto any static file web server, by copying the `sv` folder as explained in the Installation instructions provided above.
-
-## List of assets 
-
-The following build files are considered assets needed by the Spreadsheet Viewer frame:
-
-```
-sv/*.css
-sv/*.js
-sv/*.woff
-sv/*.woff2
-sv/index.html
-```
-
-## Caching headers
-
-All file names, except `sv/index.html`, are content-hashed. This means that the file names contain hashes derived from the file content and it is encouraged to use aggressive HTTP caching headers with the `css`, `js`, `woff`, `woff2` files. For example:
-
-```
-Cache-Control: max-age=31536000
-```
+Please refer to the page [[Frame assets]] for additional deployment instructions.
