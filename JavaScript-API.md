@@ -30,12 +30,21 @@ _Note about cold vs hot start._ We call it a "hot start" if you keep the iframe 
 Example:
 
 ```js
-import { SpreadsheetViewer } from `./clientLibrary`;
+import { SpreadsheetViewer } from './clientLibrary';
 
-const sv = SpreadsheetViewer({ container: document.querySelector('#spreadsheet-viewer') });
-sv.then(function(spreadsheetViewerInstance) {
-  spreadsheetViewerInstance.loadWorkbook(workbookUrl, 0, 'the-file.xlsx');
-});
+SpreadsheetViewer({ 
+  container: document.querySelector('div#spreadsheet-viewer'), 
+  assetsUrl: '/spreadsheet-viewer/sv/index.html'
+})
+  .then(instance => {
+    instance.configure({
+      licenseKey: 'evaluation' // contact us to order a license key for commercial use beyond evaluation
+    })
+    instance.loadWorkbook('/example.xlsx', 0);
+  })
+  .catch(error => {
+    console.error(error.message);
+  });
 ```
 
 ## SpreadsheetViewerInstance
