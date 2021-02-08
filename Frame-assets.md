@@ -25,6 +25,8 @@ Other files include CSS (stylesheets for the presentation layer), JS (scripts fo
 
 Spreadsheet Viewer frame assets can be deployed onto any static file web server, by simply copying the whole `sv` folder, as demonstrated in the [[Installation]] instructions.
 
+If the assets are served from a different origin (for strict security), make sure that the server includes proper CORS headers. Refer to the [[Security]] page for details.
+
 ## Caching headers
 
 All file names, except for the entry point (`index.html`), are content-hashed. This means that the file names contain hashes derived from the file content and it is encouraged to use aggressive HTTP caching headers with the `css`, `js`, `woff`, `woff2` files. For example:
