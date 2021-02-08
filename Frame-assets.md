@@ -7,7 +7,7 @@ Throughout this documentation, we use the term "frame assets". By this, we mean 
 
 The following screenshot shows the list of all frame assets contents as of the version 1.0.0:
 
-`screenshot`
+![img](./img/frame_assets.png)
 
 Among these files, `index.html` is an important one, because it is the file that is an endpoint of all our APIs:
 
