@@ -54,7 +54,7 @@ import { SpreadsheetViewer } from './clientLibrary';
 
 SpreadsheetViewer({ 
   container: document.querySelector('div#spreadsheet-viewer'), 
-  assetsUrl: '/spreadsheet-viewer-assets/index.html'
+  assetsUrl: '/spreadsheet-viewer/sv/index.html'
 })
   .then(instance => {
     instance.configure({
