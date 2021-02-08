@@ -36,12 +36,14 @@ Follow the steps:
 # 1. Extract the ZIP package
 $ unzip -d SpreadsheetViewer SpreadsheetViewer.zip
 
-# 2. Copy the trial build of the [[frame assets]] into the *static* assets of your project exposed on a web server
-$ cp -r SpreadsheetViewer/spreadsheet-viewer/sv <your-project>/static/sv
+# 2. Copy the trial build of the frame assets into the *static* assets of your project exposed on a web server
+$ cp -r SpreadsheetViewer/spreadsheet-viewer/sv <your-project>/static/spreadsheet-viewer/sv
 
 # 3. Copy the JavaScript API module into your JavaScript source code
 $ cp SpreadsheetViewer/spreadsheet-viewer/client-library/clientLibrary.js <your-project>
 ```
+
+Please refer to the page [[Frame assets]] for additional deployment instructions.
 
 
 # Usage
@@ -68,5 +70,3 @@ SpreadsheetViewer({
 ```
 
 Please refer to the page [[JavaScript API]] for more detailed usage instructions, including information about the polyfills needed to support IE11.
-
-Please refer to the page [[Frame assets]] for additional deployment instructions.
