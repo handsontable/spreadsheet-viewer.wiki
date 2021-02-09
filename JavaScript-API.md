@@ -40,7 +40,7 @@ SpreadsheetViewer({
     instance.configure({
       licenseKey: 'evaluation' // contact us to order a license key for commercial use beyond evaluation
     })
-    instance.loadWorkbook('/example.xlsx', 0);
+    instance.loadWorkbook('/example.xlsx', 0); // also available: loading from Base64 and ArrayBuffer
   })
   .catch(error => {
     console.error(error.message);
