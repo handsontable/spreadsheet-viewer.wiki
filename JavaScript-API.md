@@ -66,13 +66,14 @@ The only argument is an object with the following properties:
 
 #### loadWorkbook(workbook, sheet, fileName)
 
-Request message to Spreadsheet Viewer to render a file. Provided a URL, Spreadsheet Viewer will download and render the file. Provided a [Data URL](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs) or an `ArrayBuffer`, Spreadsheet Viewer will render the file contents without additional downloading.
-
-While loading and parsing the workbook file, Spreadsheet Viewer displays an animated loading screen.
+Request message to Spreadsheet Viewer to render a file from a URL or a representation of the file in memory. While loading and parsing the workbook file, Spreadsheet Viewer displays an animated loading screen.
 
 Arguments:
 
-- `workbook`: Required. A URL to a workbook file, or a base64-encoded string (Data URL) representing the file contents or an ArrayBuffer with the file contents.
+- `workbook`: Required. Should be one of the following:
+   - (type: `string`) A URL to a workbook file. Spreadsheet Viewer will download and render the file.
+   - (type: `ArrayBuffer`) An array buffer with the file contents. Spreadsheet Viewer will render the file.
+   - (type: `string`) Base64-encoded [Data URL](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs) representing the file contents. Spreadsheet Viewer will base64-decode and render the file.
 - `sheet`: Required. A number, starting from 0, representing the index of the sheet within the document that will be open after the file loads.
 - `fileName`: Required if `workbook` is an `ArrayBuffer`, otherwise optional. A string representing a file name of the current workbook. If the file name is not provided and `workbook` is an HTTP(S) URL, the app considers the last segment of the URL as the file name (after the last `/`). Otherwise, if the file name cannot be determined, the app will show "Unnamed file" as the file name.
 
