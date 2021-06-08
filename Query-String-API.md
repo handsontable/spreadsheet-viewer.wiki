@@ -20,7 +20,7 @@ Parameter | Description
 
 Example URL: http://localhost:8080/spreadsheet-viewer/sv/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx
 
-Example URL with feature flags: http://localhost:8080/spreadsheet-viewer/sv/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx?flags=charts
+Example URL with feature flags: http://localhost:8080/spreadsheet-viewer/sv/index.html?licenseKey=demo&workbookUrl=/cypress/fixtures/tab-names.xlsx&sheet=1&themeStylesheet=dark&fileName=new-file-name.xlsx&flags=charts
 
 ## Feature flags
 
