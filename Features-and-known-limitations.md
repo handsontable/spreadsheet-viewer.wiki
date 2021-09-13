@@ -64,7 +64,11 @@ User interface is in English.
 
 ### Formulas
 
-Spreadsheet Viewer does not recalculate the formulas used in a workbook file. Rather, it displays the formula results that were stored in the file at the time of saving. This is significant for formulas related to date and time. For example, the presented result of a formula `=TODAY()` is the date when the file was last saved by a spreadsheet app that recalculated the formula.
+Spreadsheet Viewer does not recalculate the formulas used in a workbook file. Rather, it displays the formula results that were stored in the file at the time of saving. 
+
+Note that the calculated result of the **date and time** functions that we can find in the XLSX file is different to what you can see when reopening the file in Excel. For example, the stored calculated result of the function `TODAY` is the date when the file was last saved. So, if a file was last saved on January 1st, 2019, opening it in Spreadsheet Viewer will show `1-Jan-19` in place of the `=TODAY()` formula, while opening it in Excel will show the current date.
+
+Some XLSX generators (e.g. `xlsx-populate`) do not include the calculated result of the formulas in the generated XLSX files. In that case, Spreadsheet Viewer shows an **empty cell** or a formatted value based on zero input (e.g. `1/0/00` for `=TODAY()`). We recommend using an XLSX generator that can properly include the result of the formula in the file, or processing your generated files with a converter that can fix that. For example, the command `soffice.exe --convert-to xlsx file.xlsx --outdir outdir --headless` uses LibreOffice to load `file.xlsx` and save it as `outdir/file.xlsx` while fixing the calculation result.
 
 ### Zoom
 
